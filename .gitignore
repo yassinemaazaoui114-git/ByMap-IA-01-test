@@ -1,0 +1,20 @@
+# Python: created on each computer, never shared
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Secrets
+.env
+
+# The test document belongs to ByMap
+Test-PFE-ByMap-IA-01-EN.pdf
+
+# Planning files: kept on this PC only
+CLAUDE.md
+PROJECT_CONTEXT.md
+ROADMAP.md
+SPEC.md
+docs/ROADMAP-DONE.md
+docs/COMMANDS.md
+docs/HISTORY.md
+docs/MY-NOTES.md
