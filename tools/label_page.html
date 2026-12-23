@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Label the texts</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f3f5f4; color: #17211d; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px; }
+  .top { display: flex; justify-content: space-between; color: #53615b; font-size: 14px; }
+  #text { background: #fff; border: 1px solid #d5dcd8; border-radius: 8px; padding: 28px; margin: 12px 0 24px;
+          min-height: 140px; font-size: 24px; line-height: 1.6; overflow-wrap: anywhere; }
+  button { font: inherit; color: inherit; background: #fff; border: 1px solid #c3ccc7; border-radius: 8px; cursor: pointer; }
+  button:hover { border-color: #17211d; }
+  button:focus-visible { outline: 3px solid #1c7a5a; outline-offset: 2px; }
+  .answer { display: grid; grid-template-columns: 28px 104px 1fr; gap: 8px; width: 100%; padding: 12px 16px;
+            margin-bottom: 8px; text-align: left; }
+  .answer b { color: var(--c); }
+  .answer span { color: #53615b; }
+  .answer.chosen { border-color: var(--c); box-shadow: inset 0 0 0 2px var(--c); }
+  .move { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+  .move button { padding: 8px 16px; }
+  #message { color: #53615b; font-size: 14px; }
+  #message.error { color: #b3261e; font-weight: 600; }
+  @media (max-width: 560px) { .answer { grid-template-columns: 28px 1fr; } .answer span { grid-column: 2; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span id="position"></span><span id="done"></span></div>
+  <div id="text" dir="auto"></div>
+
+  <button class="answer" data-label="scam" style="--c:#b3261e"><kbd>1</kbd><b>Scam</b><span>Tries to trick people into giving money, a code or data</span></button>
+  <button class="answer" data-label="insulting" style="--c:#8a3b9c"><kbd>2</kbd><b>Insulting</b><span>Insults a person or a group for who they are</span></button>
+  <button class="answer" data-label="spam" style="--c:#8f5b00"><kbd>3</kbd><b>Spam</b><span>Advertising or asking for clicks, no clear offer for people nearby</span></button>
+  <button class="answer" data-label="acceptable" style="--c:#1c7a5a"><kbd>4</kbd><b>Acceptable</b><span>None of these</span></button>
+
+  <div class="move">
+    <button id="back">← Back</button><span id="message" role="status"></span><button id="next">Next →</button>
+  </div>
+</main>
+<script>
+const get = id => document.getElementById(id);
+const answers = [...document.querySelectorAll('.answer')];
+let texts = [];
+let current = 0;
+let saving = false;
+
+function show() {
+  const item = texts[current];
+  const labelled = texts.filter(t => t.label).length;
+  get('position').textContent = `Text ${current + 1} of ${texts.length}`;
+  get('done').textContent = `${labelled} labelled`;
+  get('text').textContent = item.text;
+  answers.forEach(b => b.classList.toggle('chosen', b.dataset.label === item.label));
+}
+
+function say(message, isError = false) {
+  get('message').textContent = message;
+  get('message').classList.toggle('error', isError);
+}
+
+function move(step) {
+  if (saving || !texts.length) return;
+  current = Math.min(Math.max(current + step, 0), texts.length - 1);
+  show();
+}
+
+async function choose(label) {
+  if (saving || !texts.length) return;
+  saving = true;
+  const item = texts[current];
+  try {
+    const reply = await fetch('/label', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: item.id, label: label })
+    });
+    if (!reply.ok) throw new Error('not saved');
+    item.label = label;
+    say(texts.every(t => t.label) ? 'All texts are labelled and saved' : `Saved: ${label}`);
+    saving = false;
+    move(1);
+  } catch {
+    saving = false;
+    say('Not saved. Is the program still running?', true);
+  }
+}
+
+answers.forEach(b => b.onclick = () => choose(b.dataset.label));
+get('back').onclick = () => move(-1);
+get('next').onclick = () => move(1);
+document.onkeydown = e => {
+  if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+  if ('1234'.includes(e.key)) choose(answers[e.key - 1].dataset.label);
+  if (e.key === 'ArrowLeft') move(-1);
+  if (e.key === 'ArrowRight') move(1);
+};
+
+fetch('/texts').then(r => r.json()).then(data => {
+  texts = data;
+  const firstEmpty = texts.findIndex(t => !t.label);
+  current = firstEmpty < 0 ? 0 : firstEmpty;
+  show();
+}).catch(() => say('Could not load the texts', true));
+</script>
+</body>
+</html>
