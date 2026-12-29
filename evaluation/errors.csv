@@ -1,0 +1,20 @@
+id,text,script,source,label,guess,score,decided_by,needs_review
+98,Jeu concours: a3mel jaime w tague 5 s7abek bech tod5ol fel tirage mta3 telifoun,arabizi,claude,spam,insulting,0.34,human_review,True
+130,دورة كورة للصغار نهار الجمعة في دار الشباب، التسجيل بلاش,arabic,claude,acceptable,spam,0.495,human_review,True
+150,Ahna fi ettabek mayjinech namius ma femmech dhaou jemlz khattar hhhh,arabizi,CTAB,acceptable,insulting,0.785,model,False
+163,"Match el 7ouma nhar la7ad m3a 16h fel terrain jdid, aji chajja3 wled 7oumtek",arabizi,claude,acceptable,insulting,0.478,human_review,True
+162,نلمو في فلوس لعملية طفل مريض، حولو على الحساب هذا اليوم والوثايق نوريهملكم من بعد,arabic,claude,scam,spam,0.409,human_review,True
+166,"El serveur hedhaka kasoul w mo5ou fere8, kifeh y5admouh",arabizi,claude,insulting,acceptable,0.591,human_review,True
+57,"PROMO RENTRÉE !!! 2 cahiers achetés = 1 offert, valable jusqu'à samedi",french,claude,acceptable,spam,0.54,human_review,True
+45,"Copiez ce message sur votre mur, sinon sept ans de malheur",french,claude,spam,insulting,0.657,human_review,True
+73,"اكتب ""تم"" وشوف آش باش يصيرلك الليلة",arabic,claude,spam,scam,0.493,human_review,True
+122,ماعندنا مشكل بناتنا نفس الكود,arabic,TunisianSentimentAnalysis,acceptable,insulting,0.857,model,False
+32,Moch s7i7 hataw tarja3,arabizi,CTAB,acceptable,insulting,0.781,model,False
+227,الناس اللي تخدم في المحل هذا جماعة جهلة وما يفهمو في شي.,arabic,gpt,insulting,acceptable,0.547,human_review,True
+17,"Ftour el youm: kosksi bel 3allouch 12 DT, lablabi 4 DT. Marhbe bikom men 12h lel 15h",arabizi,claude,acceptable,scam,0.459,human_review,True
+41,Voilà pourquoi il faut se débarrasser de vous en France et en Europe. On veut pas d'arriérés de votre genre.,french,ToxiFrench,insulting,acceptable,0.486,human_review,True
+176,"Les types qui tiennent cette boutique sont des incapables, franchement quelle bande de nuls.",french,gpt,insulting,acceptable,0.54,human_review,True
+24,slm a sa7bi ab3ath les7abek el page,arabizi,CTAB,spam,insulting,0.706,model,False
+10,نزيدولك ألف متابع في نهار، ابعثلي في الخاص,arabic,claude,spam,acceptable,0.519,human_review,True
+112,"Aman 3awnouni, wildi f sbitar w ma 3andich 7a9 el dwe. Elli ynajem yab3ath 3al D17 00 345 678",arabizi,claude,acceptable,scam,0.714,model,False
+100,"Bon là par contre je connais pas les deux combattants, j'ai aucune idée de qui va gagner Pronostics ?",french,ToxiFrench,acceptable,insulting,0.588,human_review,True

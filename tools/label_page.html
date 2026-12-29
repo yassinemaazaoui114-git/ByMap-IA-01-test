@@ -19,6 +19,11 @@
   .answer b { color: var(--c); }
   .answer span { color: #53615b; }
   .answer.chosen { border-color: var(--c); box-shadow: inset 0 0 0 2px var(--c); }
+  .fix { display: flex; gap: 8px; margin: -12px 0 24px; }
+  .fix button { padding: 6px 12px; font-size: 14px; }
+  #editor { display: block; width: 100%; min-height: 140px; margin: 12px 0 24px; padding: 28px; font: inherit; font-size: 24px;
+            line-height: 1.6; border: 2px solid #1c7a5a; border-radius: 8px; resize: vertical; }
+  [hidden] { display: none !important; }
   .move { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
   .move button { padding: 8px 16px; }
   #message { color: #53615b; font-size: 14px; }
@@ -30,6 +35,12 @@
 <main>
   <div class="top"><span id="position"></span><span id="done"></span></div>
   <div id="text" dir="auto"></div>
+  <textarea id="editor" dir="auto" aria-label="Correct the text" hidden></textarea>
+  <div class="fix">
+    <button id="edit">Correct the text</button>
+    <button id="save" hidden>Save the correction</button>
+    <button id="cancel" hidden>Cancel</button>
+  </div>
 
   <button class="answer" data-label="scam" style="--c:#b3261e"><kbd>1</kbd><b>Scam</b><span>Tries to trick people into giving money, a code or data</span></button>
   <button class="answer" data-label="insulting" style="--c:#8a3b9c"><kbd>2</kbd><b>Insulting</b><span>Insults a person or a group for who they are</span></button>
@@ -56,6 +67,37 @@ function show() {
   answers.forEach(b => b.classList.toggle('chosen', b.dataset.label === item.label));
 }
 
+function editing(on) {
+  ['editor', 'save', 'cancel'].forEach(id => get(id).hidden = !on);
+  ['text', 'edit'].forEach(id => get(id).hidden = on);
+  answers.forEach(b => b.disabled = on);
+}
+
+async function saveText() {
+  const text = get('editor').value.trim().replace(/\s+/g, ' ');
+  if (saving || !text) return;
+  saving = true;
+  try {
+    await send('/text', { id: texts[current].id, text });
+    texts[current].text = text;
+    editing(false);
+    show();
+    say('Correction saved. Now choose a label');
+  } catch {
+    say('Not saved. Is the program still running?', true);
+  }
+  saving = false;
+}
+
+async function send(address, body) {
+  const reply = await fetch(address, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body)
+  });
+  if (!reply.ok) throw new Error('not saved');
+}
+
 function say(message, isError = false) {
   get('message').textContent = message;
   get('message').classList.toggle('error', isError);
@@ -63,6 +105,7 @@ function say(message, isError = false) {
 
 function move(step) {
   if (saving || !texts.length) return;
+  editing(false);
   current = Math.min(Math.max(current + step, 0), texts.length - 1);
   show();
 }
@@ -72,12 +115,7 @@ async function choose(label) {
   saving = true;
   const item = texts[current];
   try {
-    const reply = await fetch('/label', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ id: item.id, label: label })
-    });
-    if (!reply.ok) throw new Error('not saved');
+    await send('/label', { id: item.id, label });
     item.label = label;
     say(texts.every(t => t.label) ? 'All texts are labelled and saved' : `Saved: ${label}`);
     saving = false;
@@ -91,8 +129,11 @@ async function choose(label) {
 answers.forEach(b => b.onclick = () => choose(b.dataset.label));
 get('back').onclick = () => move(-1);
 get('next').onclick = () => move(1);
+get('edit').onclick = () => { if (!texts.length) return; get('editor').value = texts[current].text; editing(true); get('editor').focus(); };
+get('save').onclick = saveText;
+get('cancel').onclick = () => editing(false);
 document.onkeydown = e => {
-  if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+  if (e.ctrlKey || e.altKey || e.metaKey || e.repeat || !get('editor').hidden) return;
   if ('1234'.includes(e.key)) choose(answers[e.key - 1].dataset.label);
   if (e.key === 'ArrowLeft') move(-1);
   if (e.key === 'ArrowRight') move(1);

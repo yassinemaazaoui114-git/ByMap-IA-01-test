@@ -2,6 +2,11 @@
 pandas==3.1.2
 scikit-learn==1.10.0
 
+# Embedding model (multilingual-e5-small)
+onnxruntime==1.32.0
+tokenizers==1.0.1
+huggingface_hub==2.8.0
+
 # API
 fastapi==0.168.4
 uvicorn==0.58.0
@@ -9,3 +14,6 @@ uvicorn==0.58.0
 # Tests (httpx lets the tests call the API)
 pytest==9.2.0
 httpx==0.29.0
+
+# Images
+pillow==13.0.0

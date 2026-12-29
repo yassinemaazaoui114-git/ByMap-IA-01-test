@@ -1,0 +1,269 @@
+id,text,script,source,label
+1,"Vous avez été tiré au sort ! Pour recevoir votre bon d'achat de 500 DT, envoyez une photo recto verso de votre carte d'identité.",french,claude,scam
+2,كوار ث تونس مسكين هذا الشعب,arabic,TunisianSentimentAnalysis,acceptable
+3,انت واحد مغفل ومخك قد حبة الحمص,arabic,claude,insulting
+4,نحبها برشا هيا إلي تمثل المرأه التونسية أحسن تمثيل رزينه و محترمه و مثقفه و كلامها موزون ربي يوفقها محتاجين للنساء كيفها في تونس,arabic,TunisianSentimentAnalysis,acceptable
+5,L3arboun 20 DT lel gateau mta3 l3ers w el be9i ki tji te5ou commande mte3ek,arabizi,claude,acceptable
+6,"Kan t7eb ta3ref l7a9i9a 3la l artiste hedhika okteb ""tam"" w tal9aha fi awel commentaire",arabizi,claude,spam
+7,قليل الناس إلي تخدم بضمير ربي يباركلك,arabic,TunisianSentimentAnalysis,acceptable
+8,Touriste jaw yelzem iwalio 0 7ala,arabizi,CTAB,acceptable
+9,Stannit se3tin 3al pizza w jet berda!! Akher marra ncommandi men 8adi,arabizi,claude,acceptable
+10,نزيدولك ألف متابع في نهار، ابعثلي في الخاص,arabic,claude,spam
+11,"5edma fi Canada b salaire 6000 DT, dossier ya9fel lyoum. Abda b 80 DT frais d'inscription w nkalmouk",arabizi,claude,scam
+12,شكون يعرف طبيب سنان باهي ويخدم نهار السبت؟,arabic,claude,acceptable
+13,Pour l avoir goûter il est degeulasse son chocolat 0 goût,french,ToxiFrench,acceptable
+14,كلب ابن كلب و موش متربي,arabic,TunisianSentimentAnalysis,insulting
+15,شخص تافه ويعجب إلى اتفه منو,arabic,TunisianSentimentAnalysis,insulting
+16,Kleb jeykom nhar,arabizi,CTAB,insulting
+17,"Ftour el youm: kosksi bel 3allouch 12 DT, lablabi 4 DT. Marhbe bikom men 12h lel 15h",arabizi,claude,acceptable
+18,خاوتي الدزيرية و توانسة و المغاربة متبخلوش عليا بلايك وابوني بلييز,arabic,TunisianSentimentAnalysis,spam
+19,Inchalah nhasnou akthar,arabizi,CTAB,acceptable
+20,Les gens de ce quartier sont tous des sauvages,french,claude,insulting
+21,عندك طرد محجوز في البوسطة، خلص 7 دنانير على الرابط هذا باش يوصلك https://example.com/post,arabic,claude,scam
+22,لو تقوم كل مؤسسة بدورها لتغيرت الأحوال إلى الأفضل,arabic,TunisianSentimentAnalysis,acceptable
+23,"Le couscous était froid et trop salé, franchement une honte à ce prix-là",french,claude,acceptable
+24,slm a sa7bi ab3ath les7abek el page,arabizi,CTAB,spam
+25,في ظل ادارة تضرب في النوم لا يستقيم الحال,arabic,TunisianSentimentAnalysis,acceptable
+26,les femmes toutes les mêmes elles ne changeront jamais,french,ToxiFrench,insulting
+27,"Loue studio meublé près de la faculté, 380 DT par mois, visite possible tous les soirs. 00 789 012",french,claude,acceptable
+28,Touns fiha 11 mlyoun fiha 10 mlyen batal w nty t9oli 17%...,arabizi,CTAB,acceptable
+29,"Lazem yatiiiiiih dourouuuuus khousousia, talimaaaaat",arabizi,CTAB,acceptable
+30,"Très déçue par ce salon : 60 DT pour une coupe ratée, je n'y retourne plus.",french,claude,acceptable
+31,Oupah fish 7out rali barcha ou matloub il kg ib 37 €,arabizi,CTAB,acceptable
+32,Moch s7i7 hataw tarja3,arabizi,CTAB,acceptable
+33,howa sar hajir essassan inchallah on payera pas cher,arabizi,CTAB,acceptable
+34,"Bonjour, quelqu'un connaît un bon électricien vers la cité Ennour ?",french,claude,acceptable
+35,"Dha3li portefeuille a7mar 9rib men station louage, elli l9ah y3ayetli 3al 00 456 789 ya3tih essa7a",arabizi,claude,acceptable
+36,La caissière est une grosse vache qui ne sait même pas compter,french,claude,insulting
+37,"Application t5allik tchouf chkoun d5al lel profil mte3ek, jarrabha: https://example.com/app",arabizi,claude,spam
+38,"Attention, ce garagiste m'a facturé une pièce qu'il n'a jamais changée. Gardez vos reçus.",french,claude,acceptable
+39,ملا مسلسل و الله يعمل العار ياخي تتفرجوا قدام داركم هكة الزح عملتوا الريحة ناس تمشي تصلي التراويح و هيا تعملوا سلعة مغشوشة هه حالة و برا,arabic,TunisianSentimentAnalysis,acceptable
+40,3andi iPhone b 300 DT kahaw 5ater msefer ghodwa. 7awel noss el flous tawa w nab3athhoulek fel louage,arabizi,claude,scam
+41,Voilà pourquoi il faut se débarrasser de vous en France et en Europe. On veut pas d'arriérés de votre genre.,french,ToxiFrench,insulting
+42,Moulet l7anout hedhi wejhha kif el 9erd w lsenha ama5eb,arabizi,claude,insulting
+43,Yektheb el kalb,arabizi,CTAB,insulting
+44,فيزا لإيطاليا مضمونة في 15 يوم، نصف المبلغ مسبق والباقي كي تسافر، ما نجموش نتقابلو توة,arabic,claude,scam
+45,"Copiez ce message sur votre mur, sinon sept ans de malheur",french,claude,spam
+46,"Don du sang samedi matin devant l'hôpital régional, venez nombreux",french,claude,acceptable
+47,"Je donne mon chiot, il est adorable. Il faut juste payer le transport, 70 DT, avant l'envoi.",french,claude,scam
+48,الضو مقصوص على الحومة من الصباح، فما شكون يعرف وقتاش يرجع؟,arabic,claude,acceptable
+49,Hhh 7lowa ama yeser kathartelha mesieux,arabizi,CTAB,acceptable
+50,"Suite à une erreur, nous devons vous rembourser 64 DT. Indiquez votre numéro de carte et la date d'expiration sur https://example.com/remboursement",french,claude,scam
+51,Vous n'allez pas croire ce que cette maman a trouvé dans son frigo... la suite en commentaire,french,claude,spam
+52,استثمر معانا 200 دينار وكل جمعة تاخذ 100 ربح، المكان محدود والدفع قبل العشية,arabic,claude,scam
+53,"Il y a un problème avec l'islam, dis le sale hypocrite",french,ToxiFrench,insulting
+54,مستوى منحط جاهل متاع,arabic,TunisianSentimentAnalysis,insulting
+55,E3mel partage lel post hedha 3and 10 s7abek w tchouf zahrek kifeh yetbaddel,arabizi,claude,spam
+56,ach mjaybou lih hal barnamej hal 5amej,arabizi,CTAB,acceptable
+57,"PROMO RENTRÉE !!! 2 cahiers achetés = 1 offert, valable jusqu'à samedi",french,claude,acceptable
+58,أنا من خدمة الحرفاء، فما مشكلة في حسابك. قلي الكود اللي جاك توة باش نصلحوها,arabic,claude,scam
+59,"T'as vu le comportement de tes cousins ? Vous êtes pas capables de développer un seul pays, vous êtes des attardax c'est la réalité",french,ToxiFrench,insulting
+60,مبروك عليك! اختارك الحانوت باش تربح تلفزة، تخلص كان مصروف التوصيل 25 دينار,arabic,claude,scam
+61,salem chkoun li mn nabeul haba nssakssiha svp yab3atli msg,arabizi,CTAB,acceptable
+62,"Courage l'op, c'est juste une mauvaise passe....",french,ToxiFrench,acceptable
+63,"Je connais pas bien, il y a des rues piétonnes avec des commerces etc ?",french,ToxiFrench,acceptable
+64,Mala kalba rabi yinta9em menha,arabizi,CTAB,insulting
+65,Ena 3andi kourih wsoumt welhamdou lileh amma 3andi imssek chnouwe na3mil,arabizi,CTAB,acceptable
+66,Men 3and el banka: compte mte3ek bech yetsakker. Ab3athelna noumrou el carta w el code elli fi dharha,arabizi,claude,scam
+67,Tfooooh 3lik ya khamja ya,arabizi,CTAB,insulting
+68,ناقص رجولة وقح قبيح قليل تربية,arabic,TunisianSentimentAnalysis,insulting
+69,Lui aussi c'est un low qi très facile à manipuler avec un peu de trash talk,french,ToxiFrench,insulting
+70,"Inti wa7ed bhim ma tefhem chay, barra a9ra 9bal ma ta7ki",arabizi,claude,insulting
+71,"Salut c'est moi, j'ai changé de numéro. Tu peux me dépanner d'une recharge de 20 DT ? Je te rends ça demain",french,claude,scam
+72,nheb nsalefkom ema entouma 9aleba.,arabizi,CTAB,insulting
+73,"اكتب ""تم"" وشوف آش باش يصيرلك الليلة",arabic,claude,spam
+74,Jme3et el jiha hedhika lkol hmej w ma 3andhom 7atta tarbia,arabizi,claude,insulting
+75,battal w7altek kelkalb wem3arres!!!! 3lech newi,arabizi,CTAB,insulting
+76,"Pain complet et viennoiseries tous les matins dès 6h, baguette à 0,250 DT",french,claude,acceptable
+77,Mabrouk! Ra9mek rba7 telifoun jdid. Bech yousslek ab3ath 15 DT recharge 3al 00 234 567,arabizi,claude,scam
+78,être de gauche c'est avoir la virilité du schtroumph à lunettes.,french,ToxiFrench,insulting
+79,ربي معاك يا بنيتي من الاعداء,arabic,TunisianSentimentAnalysis,acceptable
+80,سامحني، بعثتلك رصيد بـ 20 دينار بالغلطة. يعيشك رجعهملي على 00 678 901,arabic,claude,scam
+81,Yezzou mel ketheb,arabizi,CTAB,acceptable
+82,بهايم حيوانات اعدم الهموم,arabic,TunisianSentimentAnalysis,insulting
+83,"Ya 5ouya ena wled 3ammek, telifouni tkasser w ne5dem b noumrou jdid. Sallefni 200 DT tawa b mandat w nraj3hom ghodwa",arabizi,claude,scam
+84,Ti enty hata lin ta9der 3al 5 milles mta3 i3ana,arabizi,CTAB,acceptable
+85,Bellehi eli 3abdou el video yeb3thou,arabizi,CTAB,acceptable
+86,"Mou3awna 3ejla lel 3aylet: 400 DT. Sajjel b esmek, noumrou carte d'identité w code elli yjik SMS",arabizi,claude,scam
+87,وصلت السلعة الجديدة متاع المدارس، كراسات من 2 دينار وكرطابل من 35 دينار,arabic,claude,acceptable
+88,Adieu la coupe du monde entre pote cette été :snif:,french,ToxiFrench,acceptable
+89,نبيع في زيت زيتون جديد، اللتر بـ 18 دينار، كلمني على 00 567 890,arabic,claude,acceptable
+90,ها الكلب هذا مزال يمد في وجهو في التلفزة,arabic,TunisianSentimentAnalysis,insulting
+91,كرهبة بنصف سومها خاطر صاحبها مهاجر، احجزها بـ 500 دينار حوالة قبل ما ياخذها واحد آخر,arabic,claude,scam
+92,دار للكراء قريبة من المحطة، 400 دينار في الشهر. تجي تشوفها قبل ما تخلص حتى مليم,arabic,claude,acceptable
+93,"Merci lel mecanicien elli 3awenni lbere7 fel lil, 5edma ndhifa w soum ma39oul",arabizi,claude,acceptable
+94,"Nouvelle vidéo en ligne ! Abonnez-vous, activez la cloche et partagez un max",french,claude,spam
+95,"Cours de maths niveau bac, 25 DT la séance, première séance gratuite",french,claude,acceptable
+96,معجبتنيش الاغنية حتى طرف لا علاقة بالكليب,arabic,TunisianSentimentAnalysis,acceptable
+97,نعطيو قروض من غير ضامن في نهار واحد. ابعث صورة بطاقة التعريف ومعاها 30 دينار متاع الملف,arabic,claude,scam
+98,Jeu concours: a3mel jaime w tague 5 s7abek bech tod5ol fel tirage mta3 telifoun,arabizi,claude,spam
+99,les gauchos qui récite les média mainstream ces low iq sont tellement facile à manipuler,french,ToxiFrench,insulting
+100,"Bon là par contre je connais pas les deux combattants, j'ai aucune idée de qui va gagner Pronostics ?",french,ToxiFrench,acceptable
+101,ما تحشموش و ما عندكمش ذرة أخلاق كان العراء و قلة الحياء حسبي الله و نعم الوكيل فيكم,arabic,TunisianSentimentAnalysis,acceptable
+102,"Gagnez 1000 abonnés par semaine, écrivez-moi en privé",french,claude,spam
+103,"Tu es vraiment trop bête pour comprendre un menu, retourne à l'école",french,claude,insulting
+104,"Follow 3la follow, kol wa7ed y7ot compte mte3ou fel commentaire",arabizi,claude,spam
+105,Dixit une grosse keyette de 95 kilos avec des pieds de hobbit.,french,ToxiFrench,insulting
+106,"Rejoignez notre groupe de bons plans, déjà 20 000 membres !!!",french,claude,spam
+107,صوتولي في المسابقة، اضغط على الرابط واعمل جام وبارطاجي,arabic,claude,spam
+108,"N7eb nbi3 table w 4 krasi, 7ala behya, 120 DT. Ijew choufouhom 9bal ma techriw, 00 123 456",arabizi,claude,acceptable
+109,أقوى قروب في تونس، ادخلو الكل قبل ما يتسكر https://example.com/group,arabic,claude,spam
+110,لو كل واحد يخدم بلادو بضمير راه تونس لباس الله يباركلو ويكثر من امثالو,arabic,TunisianSentimentAnalysis,acceptable
+111,Bhim wlbess berd3aa,arabizi,CTAB,insulting
+112,"Aman 3awnouni, wildi f sbitar w ma 3andich 7a9 el dwe. Elli ynajem yab3ath 3al D17 00 345 678",arabizi,claude,acceptable
+113,Nchallah tem7ikom ya kleb,arabizi,CTAB,insulting
+114,"Recrutement hôtesses d'accueil sans expérience, 1800 DT net. Kit de formation obligatoire : 60 DT à verser avant l'entretien.",french,claude,scam
+115,جميلة أنيقة وفوق من ذلك عفوية ربي يكون في عونها,arabic,TunisianSentimentAnalysis,acceptable
+116,ماسط لاسط و تافه,arabic,TunisianSentimentAnalysis,acceptable
+117,MAIS POURQUOI ILS FONT UNE SUITE A CETTE DAUBE???,french,ToxiFrench,acceptable
+118,"Dans quelle ville habites-tu sinon? Quels seraient les plus gros points forts et points faibles comparé à la France, spécifiquement?",french,ToxiFrench,acceptable
+119,تفووه عليك يا كلب,arabic,TunisianSentimentAnalysis,insulting
+120,غير أنا إلي يتفرج بعد صحور,arabic,TunisianSentimentAnalysis,acceptable
+121,Rabi akwa mnkom ye kleb damartw lbechriya.bkorw na mte3 kom,arabizi,CTAB,insulting
+122,ماعندنا مشكل بناتنا نفس الكود,arabic,TunisianSentimentAnalysis,acceptable
+123,Parce que c'est des conneries Y'a que les low qi qui y croient,french,ToxiFrench,insulting
+124,Nes lkol ta7ki 3al video hedhi!! Od5ol 3al lien 9bal ma yfas5ouha https://example.com/video,arabizi,claude,spam
+125,"Salam, famma chkoun ya3ref pharmacie de nuit ma7loula tawa fi Sidi Bouzid?",arabizi,claude,acceptable
+126,سكان العمارة هاذيكا الكل وسخ وما عندهمش أصل,arabic,claude,insulting
+127,القهوة باردة والسرفيس يقتل بالبطء، والله ما عادش نرجع,arabic,claude,acceptable
+128,"Quel clown ce gérant, un incapable et un moins que rien",french,claude,insulting
+129,"Bonjour, je suis intéressé par votre annonce. Je vous paie par chèque de 900 DT et vous me rendez la différence par mandat.",french,claude,scam
+130,دورة كورة للصغار نهار الجمعة في دار الشباب، التسجيل بلاش,arabic,claude,acceptable
+131,Ya3 boukom dima les immigrés kif lebhim lekssir,arabizi,CTAB,insulting
+132,N7EB nchof le vidéo mta3h,arabizi,CTAB,acceptable
+133,حلو أما الحق مسلسل نوبة احلى باارشة,arabic,TunisianSentimentAnalysis,acceptable
+134,"Pour réserver la salle des fêtes, un acompte de 100 DT est à régler sur place contre reçu.",french,claude,acceptable
+135,"Chkoun y7eb ykabber el compte mte3ou? Nbi3 followers w likes, ab3ath msg",arabizi,claude,spam
+136,Zahma Tunis tnekit vraiment,arabizi,CTAB,acceptable
+137,"Pareillement, on a beau dire, la France, c'est magnifique :oui:",french,ToxiFrench,acceptable
+138,"URGENT votre ligne sera coupée ce soir, régularisez 12 DT ici : https://example.com/ligne",french,claude,scam
+139,"Régime jdid yna99es 10 kilo fi jom3a, kol chay fel lien li fel bio",arabizi,claude,spam
+140,"Perdu chat gris avec collier bleu, quartier du stade. Merci de m'appeler si vous le voyez.",french,claude,acceptable
+141,"Appartement vue mer à 200 DT la semaine. Je suis à l'étranger, réglez la semaine d'avance et ma sœur vous donnera les clés.",french,claude,scam
+142,Ta gueule fils de pute,french,ToxiFrench,insulting
+143,يعطيه الصحة و ربي يباركلو,arabic,TunisianSentimentAnalysis,acceptable
+144,حوايج ماركة بأسوام ما تتصدقش، توصيل للعالم الكل، ادخل للموقع https://example.com/shop,arabic,claude,spam
+145,ما تسلمشي في حقك الله معك وحسبنا الله ونعم الوكيل,arabic,TunisianSentimentAnalysis,acceptable
+146,Quel prénom te correspond ? Fais le test gratuit maintenant https://example.com/test,french,claude,spam
+147,عادي استناست بيهم أولاد حومتنا كيف مانشوفهمش كل يوم تنقصني حاجة,arabic,TunisianSentimentAnalysis,acceptable
+148,احلى دنيا يا دنيا اخرى منورين منورين منورين,arabic,TunisianSentimentAnalysis,acceptable
+149,غلطوا معايا في الحساب وخذاو 5 دنانير زايدة، كي رجعت رجعوهملي واعتذرو,arabic,claude,acceptable
+150,Ahna fi ettabek mayjinech namius ma femmech dhaou jemlz khattar hhhh,arabizi,CTAB,acceptable
+151,لطف كل يوم نسمعو جريمة في تونس,arabic,TunisianSentimentAnalysis,acceptable
+152,"Perdez 8 kg sans sport ni régime, méthode naturelle : https://example.com/minceur",french,claude,spam
+153,"T7eb tdhe3ef flousek fi jom3a? A3tini 100 DT nraj3lek 300, mjarrba w madhmouna",arabizi,claude,scam
+154,بصراحة حيوان وجاهل,arabic,TunisianSentimentAnalysis,insulting
+155,"Placement garanti : vous déposez 300 DT, vous retirez 900 DT dans dix jours. Places limitées.",french,claude,scam
+156,Dima etahana mawjoudin cha3eb ymout ala tasfi9 tfouuh alihom hacha eli ma yestehelech,arabizi,CTAB,insulting
+157,أحن الى طبخ أمي و منسف أمي,arabic,TunisianSentimentAnalysis,acceptable
+158,"Menu complet sur https://example.com/menu, livraison gratuite dans toute la ville à partir de 30 DT",french,claude,acceptable
+159,Ya jme3a abonniw 3la chaine mte3i 9rib nousslou 10 000,arabizi,claude,spam
+160,"jai acheté un telephone ici ya 2 mois il marche tjrs nickel, vendeur serieux",french,claude,acceptable
+161,سر تبييض السنين في ليلة وحدة! التفاصيل في أول تعليق,arabic,claude,spam
+162,نلمو في فلوس لعملية طفل مريض، حولو على الحساب هذا اليوم والوثايق نوريهملكم من بعد,arabic,claude,scam
+163,"Match el 7ouma nhar la7ad m3a 16h fel terrain jdid, aji chajja3 wled 7oumtek",arabizi,claude,acceptable
+164,تخفيض 30% على الدجين نهارين برك!!! الحانوت محلول حتى للثمنية متاع الليل,arabic,claude,acceptable
+165,Alors y'a eu quoi cette nuit ?,french,ToxiFrench,acceptable
+166,"El serveur hedhaka kasoul w mo5ou fere8, kifeh y5admouh",arabizi,claude,insulting
+167,"Crédit, voyance, retour de l'être aimé : résultat en 24h, contactez le maître",french,claude,spam
+168,ahhhh ya 7asra 3la ayamat zman ah lawkan yarj3ou kil layam:(,arabizi,CTAB,acceptable
+169,Tant mieux Bonne journée à toi aussi ma clé,french,ToxiFrench,acceptable
+170,ابعث هالمساج لعشرة من صحابك وما توقفوش عندك، بعد يومين تجيك بشرى,arabic,claude,spam
+171,Allah yar7amha w yin3amha inchallah mithwéha alljanna,arabizi,CTAB,acceptable
+172,مولاة الصالون هاذي بومة وخايبة كيف وجهها,arabic,claude,insulting
+173,ادخلو للقناة متاعي واعملو اشتراك، كل يوم فيديو جديد,arabic,claude,spam
+174,"À La Marsa, vous connaissez un bon endroit pour acheter des gâteaux traditionnels ?",french,gpt,acceptable
+175,إنت إنسان ما تفهم في شي، ديما تعمل في الغالط وبعد تتفلسف.,arabic,gpt,insulting
+176,"Les types qui tiennent cette boutique sont des incapables, franchement quelle bande de nuls.",french,gpt,insulting
+177,Merci de transmettre votre numéro de carte et sa date d’expiration pour vérifier votre remboursement.,french,gpt,scam
+178,شكون يعرف وين نلقى كسكروت تن في المنزه يكون بنين وسومو معقول؟,arabic,gpt,acceptable
+179,للحصول على التخفيض الخاص، ابعث اسمك الكامل ورقم تليفونك وكلمة السر متاع الحساب.,arabic,gpt,scam
+180,"3andi bureau sghir lel bi3, 70dt, presque jdid w najm nwasel fi Tunis.",arabizi,gpt,acceptable
+181,"Compte mte3ek fih mochkel sécurité, ab3ath el code SMS bech n7miwh men el fermeture.",arabizi,gpt,scam
+182,ياخي شبيك غبي هكا؟ حتى أبسط حاجة ما تعرفش تعملها.,arabic,gpt,insulting
+183,"Mar7bé, fama remboursement mte3ek mazél ma tkamlch. A3mel virement 15dt lel numéro 00 123 456 bech nactiviw el dossier.",arabizi,gpt,scam
+184,"Vous avez gagné un bon d'achat, envoyez nom complet, adresse et CIN pour recevoir le cadeau.",french,gpt,scam
+185,"Pour confirmer votre remboursement, merci de communiquer votre numéro de téléphone et le mot de passe mte3ek.",arabizi,gpt,scam
+186,"Votre compte est en vérification, donnez le code SMS et votre CIN pour éviter la fermeture.",french,gpt,scam
+187,"Nbi3 machine à café, tekhdem behi, 90dt. Elli y7eb yeb3athli message.",arabizi,gpt,acceptable
+188,أعملوا متابعة للصفحة وبارطاجيو المنشورات مع صحابكم، نحب نوصل لـ 10 آلاف متابع 🔥,arabic,gpt,spam
+189,مبروك عليك ربحت في العرض متاعنا، ابعثلي الكود اللي وصلك في SMS باش نكملولك التسجيل.,arabic,gpt,scam
+190,اشتركوا في القناة متاعي، فما فيديوهات جديدة كل نهار وما تنساوش تعملوا جام.,arabic,gpt,spam
+191,جماعة كسالى وما عندهم حتى ذوق، ما يستحقوش حتى حرفون يشريلهم.,arabic,gpt,insulting
+192,"Salem, bech nraj3oulk flousek, ab3athli numéro carte bancaire w date d'expiration svp.",arabizi,gpt,scam
+193,"Votre commande est bloquée, le livreur a besoin du code de confirmation reçu sur votre téléphone.",french,gpt,scam
+194,ياخي شكون عطاكم الحق تتعاملو مع الحرفاء بالطريقة هاذي؟ ما عندكمش تربية.,arabic,gpt,insulting
+195,"Partagez cette publication dans vos groupes, faisons connaître notre page au maximum !",french,gpt,spam
+196,"Bonjour, est-ce que quelqu’un connaît les horaires du marché demain matin ?",french,gpt,acceptable
+197,Chkoun ya3ref 9ahwa behya fi centre ville w ma tkounch ghalya barcha?,arabizi,gpt,acceptable
+198,El mekla behya ama el prix mta3hom ghali barcha 3la 9imet el qualité.,arabizi,gpt,acceptable
+199,باش توصلك الهدية متاعك، يلزمك تبعث 5 دنانير مصاريف توصيل على الرقم 00 123 456.,arabic,gpt,scam
+200,Elli ybi3 fi magasin hedha 7mar w ma yfhem chay fel commerce.,arabizi,gpt,insulting
+201,"Ya weldi enti ghabi barcha, 7atta el basics ma fhemt'homch!",arabizi,gpt,insulting
+202,"Nbi3 vélo mosta3mel, 7altou behya barcha, 180dt w fama negociation.",arabizi,gpt,acceptable
+203,"Likez ma dernière publication et partagez-la avec vos amis, objectif 1000 abonnés cette semaine !",french,gpt,spam
+204,عسلامة، شكون يعرف قداش سوم الكيلو متاع الفراولة اليوم في السوق؟,arabic,gpt,acceptable
+205,"Je partage des citations et des vidéos motivantes chaque matin, pensez à vous abonner !",french,gpt,spam
+206,فما شكون جرب الحانوت الجديد في سوسة؟ يستحق نمشيلو ولا لا؟,arabic,gpt,acceptable
+207,"Promo sur les plantes décoratives, plusieurs tailles disponibles à partir de 12 DT, retrait à l'Ariana.",french,gpt,acceptable
+208,"J’ai acheté un sac hier, très bonne qualité pour le prix, je recommande.",french,gpt,acceptable
+209,"Ya 7mar, hata 7aja sghira ma ta3refch ta3melha?",arabizi,gpt,insulting
+210,نبيع في كرسي مكتب مستعمل أما نظيف، 50 دينار وقابل للتفاوض، موجود في أريانة.,arabic,gpt,acceptable
+211,"La livraison est arrivée avec une heure de retard et le sandwich était froid, déçu.",french,gpt,acceptable
+212,"Mabrouk 3lik, rbe7t cadeau! Ab3athli el code elli weslek fel SMS bech nconfirmiw el jéza.",arabizi,gpt,scam
+213,مرحبا، باش نأكدولك استرجاع فلوسك، ابعث رقم بطاقتك وتاريخ الصلوحية، وشكرا على تفهمك.,arabic,gpt,scam
+214,"Page officielle jdida, partagez el lien m3a s7abkom w od5lou tchoufou les publications https://example.com",arabizi,gpt,spam
+215,جربوا تتابعوا صفحتي الثانية، فيها تصاور وفيديوات من كل بلاصة، هذا الرابط https://example.com,arabic,gpt,spam
+216,شكون يعرف طبيب بيطري باهي في بن عروس؟ نحب ناخذ قطوسي للكشف.,arabic,gpt,acceptable
+217,"Je peux vous garder l’article jusqu’à demain, faites juste un acompte sur 00 123 456.",french,gpt,scam
+218,ما تنساوش تعملولي follow على الحساب الجديد، نحب نكبر الصفحة شوية 🙏,arabic,gpt,spam
+219,"Pour débloquer votre remboursement, réglez d'abord 5 DT de frais sur ce numéro 00 123 456.",french,gpt,scam
+220,البيتزا متاعهم غالية ياسر والعجينة موش طايبة مليح، بصراحة ما ننصحش بيها.,arabic,gpt,acceptable
+221,فما عرض على العطورات، القارورة بـ 25 دينار والتوصيل متوفر لتونس الكبرى.,arabic,gpt,acceptable
+222,ياخي إنت بهيم ولا تتغشش وحدك؟ حتى الكلام ما تعرفش تحكيه.,arabic,gpt,insulting
+223,أهلا بيك، فما مبلغ مستحق ليك وما نجموش نحولوه كان ما تبعثناش رقم بطاقة التعريف متاعك.,arabic,gpt,scam
+224,"Elli yekhdmou fel magasin hedha bheyem, ma 3andhom 7atta fekra 3al khedma.",arabizi,gpt,insulting
+225,تابعوني على الصفحة الجديدة متاعي، كل يوم نحط محتوى جديد ❤️,arabic,gpt,spam
+226,"Objectif 10 000 abonnés avant la fin du mois, aidez-moi en suivant ma page !",french,gpt,spam
+227,الناس اللي تخدم في المحل هذا جماعة جهلة وما يفهمو في شي.,arabic,gpt,insulting
+228,"Abonnez-vous à ma page, je partage des vidéos tous les jours, merci pour le soutien ❤️",french,gpt,spam
+229,Su2el: chkoun ya3ref réparateur téléphones behi fi Ben Arous?,arabizi,gpt,acceptable
+230,"Lot de livres scolaires à vendre, très bon état, 25 DT le tout, retrait à Nabeul.",french,gpt,acceptable
+231,"Follow me w a3mel partage, n7eb barcha abonnés jdod, merci 3la support!",arabizi,gpt,spam
+232,"Je cherche un réparateur sérieux pour ma machine à laver, de préférence vers Ben Arous.",french,gpt,acceptable
+233,"El service mte3hom catastrophique, stannit nos se3a w fel lekher el commande ghalta!",arabizi,gpt,acceptable
+234,Chnowa a7sen blasa nechriw menha 7weyej sghar lel sghar fi Sousse?,arabizi,gpt,acceptable
+235,Chkoun 3andou fekra 3la soum karhba occasion fi Tounes? Nlawwej 3la wa7da sghira.,arabizi,gpt,acceptable
+236,"Ce vendeur est un vrai idiot, il ne sait même pas parler correctement aux clients.",french,gpt,insulting
+237,"A3mlouli follow 3al compte Instagram mte3i, contenu kol nhar w surprises barcha 🔥",arabizi,gpt,spam
+238,Le café du quartier est sympa mais franchement le service est trop lent.,french,gpt,acceptable
+239,"Bonsoir, votre réservation est presque confirmée. Envoyez-moi le code reçu par SMS pour valider le dossier.",french,gpt,scam
+240,"Très bonne expérience chez le petit restaurant du coin, portions généreuses et prix raisonnables.",french,gpt,acceptable
+241,"Suivez mon compte svp, bientôt des concours et plein de nouvelles publications 🔥",french,gpt,spam
+242,Cliquez 3al lien hedha bech tchoufou les nouveautés mte3i https://example.com,arabizi,gpt,spam
+243,"Mabrouk 3lik, fama prime 150dt تستحقها. Khalles 5dt frais dossier 3al numéro 00 123 456.",arabizi,gpt,scam
+244,"Votre compte a été choisi pour un cadeau, envoyez votre CIN et votre adresse pour recevoir le colis.",arabizi,gpt,scam
+245,"Pour corriger le virement envoyé par erreur, renvoyez 20 DT et je vous rembourse après.",french,gpt,scam
+246,"3aslema, el magasin hedha ma 3andhomch 7atta torbiya, yet3amlou m3a la3bed b tari9a khayba.",arabizi,gpt,insulting
+247,"3aslema, fama chkoun jarreb el 7anout jdid fi l'Ariana? Chnowa raykom fih?",arabizi,gpt,acceptable
+248,Cliquez sur mon nouveau blog pour lire mes articles et découvrir toutes mes actualités : https://example.com,french,gpt,spam
+249,"A3mlou like lel page w partagew el publication, objectif mte3na 20k followers!!!",arabizi,gpt,spam
+250,"Je vends une petite table en bois en bon état, prix 45 DT, à récupérer à Sfax.",french,gpt,acceptable
+251,"Ce client est un abruti, il comprend rien et se croit toujours plus malin.",french,gpt,insulting
+252,"Page jdida mte3i, follow w partagez, n7eb nwassel lel 5000 abonnés ❤️",arabizi,gpt,spam
+253,اعمل لايك وبارطاجي البوست مع 5 صحابك، لازم نوصلو للهدف متاعنا اليوم!,arabic,gpt,spam
+254,عندي طاولة صغيرة للبيع، حالتها باهية برشا، سومها 80 دينار واللي يهمو يحكي معايا.,arabic,gpt,acceptable
+255,"3aslema, fama 25dt crédit fi compte mte3ek. Ab3athli el code elli weslek bech n7awloulek el solde.",arabizi,gpt,scam
+256,اللي يحب يتفرج على المحتوى متاعي يدخل للرابط هذا https://example.com,arabic,gpt,spam
+257,مشيت للمحل البارح والحقيقة الخدمة هايلة والناس غادي يعاملو بالباهي.,arabic,gpt,acceptable
+258,عسلامة، باش نرجعولك الفلوس اللي خلصتهم بالغلط، حول 10 دنانير للتأكيد وبعد نبعثولك المبلغ كامل.,arabic,gpt,scam
+259,"Quelqu'un cherche un petit frigo d'occasion ? Le mien fonctionne parfaitement, 180 DT négociable.",french,gpt,acceptable
+260,"Chaussures pour homme presque neuves, taille 42, prix 60 DT. Contact au 00 123 456.",french,gpt,acceptable
+261,"Le prix des légumes a trop augmenté cette semaine, même les tomates deviennent un luxe !!!",french,gpt,acceptable
+262,"Je propose des montages vidéo et des designs, retrouvez mes réalisations sur mon profil.",french,gpt,acceptable
+263,مبروك، اسمك خرج في القرعة! ابعثلي الكود السري اللي وصلك باش نبعثلك الجائزة.,arabic,gpt,scam
+264,Quelqu’un sait si le magasin de vêtements près de l’Ariana ouvre aussi le dimanche ?,french,gpt,acceptable
+265,"Nouveau compte Instagram, cliquez ici pour découvrir mon contenu : https://example.com",french,gpt,spam
+266,حسابك باش يتسكر اليوم، ابعث الكود اللي جاك في التليفون باش نثبتو الهوية متاعك.,arabic,gpt,scam
+267,Est-ce que la salle de sport du centre propose des abonnements pour un seul mois ?,french,gpt,acceptable
+268,"Abonnez-vous lel chaîne mte3i, videos jdod kol jem3a, ma tfoutouch el contenu!",arabizi,gpt,spam
